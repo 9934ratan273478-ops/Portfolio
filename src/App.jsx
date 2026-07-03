@@ -7,7 +7,7 @@ import Education from "./components/Education";
 import Certificates from "./components/Certificates";
 import Aboutsection from "./components/Aboutsection";
 import Experience from "./components/Experience";
-import Project from "./components/project";
+import Project from "./components/Project";
 import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
 
