@@ -20,8 +20,8 @@ const Project = () => {
       title: "Portfolio Website",
       desc: "A responsive personal portfolio showcasing my skills, projects, and certifications.",
       tech: ["React", "Tailwind CSS", "JavaScript"],
-      live: "https://your-portfolio-link.com", // Replace with your portfolio link
-      github: "https://github.com/yourusername/portfolio", // Replace with your GitHub repo
+      live: "https://portfolio-g9wm.vercel.app/", // Replace with your portfolio link
+      github: "https://github.com/9934ratan273478-ops/Portfolio", // Replace with your GitHub repo
     },
   ];
 
