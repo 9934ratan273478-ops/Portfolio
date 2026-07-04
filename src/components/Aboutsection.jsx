@@ -12,7 +12,7 @@ const Aboutsection = () => {
           </h2>
 
           <p className="text-gray-400 text-base lg:text-lg leading-relaxed">
-            Hi, I'm Raj Ratan, a third-year B.Tech student specializing in
+            Hi, I'm Raj Ratan, a fourth-year B.Tech student specializing in
             Computer Science (Data Science) with a strong interest in software
             development and web technologies. I have learned Core Java and built
             two full-stack MERN (MongoDB, Express.js, React.js, and Node.js)

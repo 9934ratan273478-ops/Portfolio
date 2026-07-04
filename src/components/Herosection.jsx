@@ -3,6 +3,17 @@ import React from "react";
 import Hero from "../assets/raj2.png";
 
 const Herosection = () => {
+    const handleHireMe = () => {
+        const contactSection = document.getElementById("contact");
+
+        if (contactSection) {
+            contactSection.scrollIntoView({
+                behavior: "smooth",
+                block: "start",
+            });
+        }
+    };
+
     return (
         <section className="relative w-full" data-aos="zoom-in-up">
             <div className="absolute top-0 inset-x-0 h-64 flex items-start">
@@ -13,6 +24,7 @@ const Herosection = () => {
 
             <div className="w-full px-5 sm:px-8 md:px-12 lg:px-8 max-w-5xl lg:max-w-7xl mx-auto relative">
                 <div className="grid lg:grid-cols-2 gap-10 xl:gap-14 relative pt-24 lg:max-w-none max-w-2xl md:max-w-3xl mx-auto">
+                    {/* Left Side */}
                     <div className="lg:py-6">
                         <div className="text-center lg:text-left">
                             <h1 className="pt-4 text-white font-bold text-4xl md:text-5xl lg:text-6xl">
@@ -23,51 +35,57 @@ const Herosection = () => {
                                 👋
                             </h1>
                         </div>
-                        <p className="text-gray-300 pt-8 text-center lg:text-left mx-auto max-w-xl">
-                        A Third-year B.Tech student specializing in Computer Science (Data Science). I have learned Core Java and the MERN Stack, and I've built two full-stack web projects. I'm passionate about web development and continuously improving my technical skills.
 
+                        <p className="text-gray-300 pt-8 text-center lg:text-left mx-auto max-w-xl">
+                            A Fourth-year B.Tech student specializing in Computer Science
+                            (Data Science). I have learned Core Java and the MERN Stack,
+                            and I've built two full-stack web projects. I'm passionate
+                            about web development and continuously improving my technical
+                            skills.
                         </p>
+
                         <div className="flex items-center gap-3 pt-9 flex-col sm:flex-row sm:w-max lg:mx-0">
-                            <button className="px-6 md:px-7 py-3 rounded-full relative group w-full sm:w-max flex justify-center">
-                                <span
-                                    className="absolute inset-0 rounded-3xl group-hover:scale-105 origin-center transition-all ease-in-out bg-primary border-2 border-transparent"
-                                ></span>
+                            {/* Hire Me Button */}
+                            <button
+                                onClick={handleHireMe}
+                                className="px-6 md:px-7 py-3 rounded-full relative group w-full sm:w-max flex justify-center cursor-pointer"
+                            >
+                                <span className="absolute inset-0 rounded-3xl group-hover:scale-105 origin-center transition-all ease-in-out bg-primary border-2 border-transparent"></span>
 
                                 <span className="relative flex items-center justify-center text-white">
                                     Hire Me
                                 </span>
                             </button>
+
+                            {/* Download Resume Button */}
                             <button className="border border-cyan-400 px-6 md:px-7 py-3 rounded-full relative group w-full sm:w-max flex justify-center">
                                 <div className="hover:scale-105 transition-all ease-in-out flex justify-center items-center relative">
-                                    <div className="hover:scale-105 transition-all ease-in-out flex justify-center items-center relative">
-                                        <div className="svg-container">
-                                            <Download
-                                                size={18}
-                                                className="text-primary"
-                                            />
-                                            <div className="download-loader text-white hidden"></div>
-                                        </div>
+                                    <div className="svg-container flex items-center">
+                                        <Download
+                                            size={18}
+                                            className="text-primary"
+                                        />
+                                        <div className="download-loader text-white hidden"></div>
 
                                         <a
                                             href="/resume.pdf"
                                             download="resume.pdf"
                                             className="pl-2 text-primary"
                                         >
-                                            Download resume
+                                            Download Resume
                                         </a>
                                     </div>
                                 </div>
                             </button>
                         </div>
                     </div>
+
+                    {/* Right Side */}
                     <div className="lg:h-full md:flex">
                         <div className="flex w-full h-96 min-h-96 lg:min-h-[none] lg:w-full lg:h-full items-center relative">
-                            <div className="absolute z-0 top-1/2 -translate-y-1/2 w-5/6 right-0 h-[calc(80%+20px)] bg-linear-to-r opacity-25 from-[#0c64ac] to-primary blur-2xl">
-                            </div>
+                            <div className="absolute z-0 top-1/2 -translate-y-1/2 w-5/6 right-0 h-[calc(80%+20px)] bg-linear-to-r opacity-25 from-[#0c64ac] to-primary blur-2xl"></div>
 
-                            <div
-                                className="absolute h-full z-10 p-2 -translate-y-1/2 top-1/2 lg:right-3 md:right-40 sm:right-16 rounded-[30%_70%_70%_30%/30%_30%_70%_70%] shadow-lg border border-cyan-500"
-                            >
+                            <div className="absolute h-full z-10 p-2 -translate-y-1/2 top-1/2 lg:right-3 md:right-40 sm:right-16 rounded-[30%_70%_70%_30%/30%_30%_70%_70%] shadow-lg border border-cyan-500">
                                 <img
                                     src={Hero}
                                     alt="Hero pic"
@@ -82,7 +100,7 @@ const Herosection = () => {
                 </div>
             </div>
         </section>
-    )
-}
+    );
+};
 
-export default Herosection
+export default Herosection;
