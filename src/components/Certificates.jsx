@@ -14,7 +14,7 @@ const Certificates = () => {
             title: "MERN Full Stack Development",
             issuer: "EphorSys",
             date: "2026",
-            link: "#", // Add your certificate URL here
+            link: "https://drive.google.com/file/d/1F8qjsDCIgcz8sda9x1blm6puGXWAbATo/view?usp=sharing", // Add your certificate URL here
             desc: "Completed a 2-month MERN Full Stack Development course covering MongoDB, Express.js, React.js, Node.js, REST APIs, authentication, and CRUD operations. Built two full-stack web applications.",
         },
         {

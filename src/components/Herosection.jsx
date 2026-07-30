@@ -68,8 +68,8 @@ const Herosection = () => {
                                         <div className="download-loader text-white hidden"></div>
 
                                         <a
-                                            href="/resume.pdf"
-                                            download="resume.pdf"
+                                            href="/Raj_Ratan_ResumeNew.pdf"
+                                            download="Raj_Ratan_ResumeNew.pdf"
                                             className="pl-2 text-primary"
                                         >
                                             Download Resume
